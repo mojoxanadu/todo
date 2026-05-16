@@ -1,0 +1,12 @@
+GITHUB_TOKEN
+*.iml
+.gradle/
+.idea/
+local.properties
+build/
+captures/
+.cxx/
+.kotlin/
+*.apk
+*.aab
+*.keystore
